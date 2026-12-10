@@ -3,7 +3,7 @@
  "package": "reqif",
  "version": "1.0.0",
  "title": "مكتبة reqif للغة APL",
- "description": "مكتبة reqif للغة APL. كلمات عربية للغة APL تلف حزمة reqif.",
+ "description": "قراءة ملفات المتطلبات ReqIF وكتابتها بأسماء عربية: التحليل والأوامر.",
  "entry": "reqif_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
